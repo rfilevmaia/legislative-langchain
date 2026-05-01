@@ -1,0 +1,35 @@
+# requirements.txt — CongressoOrchestrator dependencies
+#
+# Install with:
+#   pip install -r requirements.txt
+#
+# Requires a running Ollama server:
+#   ollama serve
+#   ollama pull qwen2.5:14b   # or whatever OLLAMA_MODEL is set to
+
+# ── LangChain core ───────────────────────────────────────────────────────────
+langchain>=0.3.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-ollama>=0.2.0       # ChatOllama — the only LLM provider used
+
+# ── Ollama Python client (used directly by nlp_local.py / stance_detector.py)
+ollama>=0.3.0
+
+# ── Original project dependencies ────────────────────────────────────────────
+loguru>=0.7.0
+tqdm>=4.66.0
+sqlalchemy>=2.0.0
+psycopg2-binary>=2.9.0        # PostgreSQL driver
+pydantic>=2.0.0
+tenacity>=8.2.0               # retry logic in api_camara.py
+requests>=2.31.0              # HTTP client for Câmara API
+
+# ── NLP / ML ─────────────────────────────────────────────────────────────────
+bertopic>=0.16.0
+keybert>=0.8.0
+sentence-transformers>=3.0.0  # BERTimbau Large via SentenceTransformer
+
+# ── Data ─────────────────────────────────────────────────────────────────────
+pandas>=2.0.0
+pyarrow>=14.0.0               # Parquet read in discourse_agent.py ImportAgent

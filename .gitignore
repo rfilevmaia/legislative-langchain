@@ -1,0 +1,24 @@
+# macOS metadata
+._*
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Large model files
+*.pkl
+*.parquet
+*.dump
+*.sql
+
+# Environment
+.env
+venv/
+envs/
+
+# Backup files
+*_v0.py
+*_old.*
